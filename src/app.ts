@@ -4,7 +4,7 @@ import { quotes, filterQuotes } from './quotes.js'
 const app = express()
 
 app.get('/', (_req, res) => {
-  res.json({ message: "Welcome to the Dev API" })
+  res.json({ message: "Welcome to the Dev API!" })
 })
 
 app.get('/api/quotes', (req, res) => {
