@@ -1,0 +1,14 @@
+name: Demo Workflow
+
+on: push
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v7
+
+      - name: List Files
+        run: ls -la
+        
