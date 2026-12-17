@@ -23,5 +23,14 @@ describe('Quotes API', () => {
     expect(response.status).toBe(404)
     expect(response.body).toEqual({ error: 'Quote not found' })
   })
+
+  it('returns a welcome message', async() => {
+    const response = await request(app).get('/')
+
+    expect(response.status).toBe(200)
+    expect(response.body).toEqual({
+      message: process.env.WELCOME_MESSAGE
+    })
+  })
   
 })
